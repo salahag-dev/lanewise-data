@@ -16,6 +16,48 @@
       "coverage_note": "The country's OpenStreetMap border plus 20 km, so roads that cross a border briefly stay routable.",
       "packs": [
         {
+          "tag": "bahrain-20261227-2121",
+          "published_at": "2026-12-28T12:49:38Z",
+          "source": {
+            "name": "Geofabrik GCC States extract",
+            "osm_data_timestamp": "2026-12-27T21:21:36Z",
+            "newest_object": "2026-12-27T21:19:06Z",
+            "last_modified": "Mon, 28 Dec 2026 00:15:24 GMT",
+            "md5": "a2a411f997b808b311a1d27d98a5dd0b"
+          },
+          "built_at": "2026-12-28T12:49:31Z",
+          "run": "https://github.com/salahag-dev/lanewise-data/actions/runs/52298028221",
+          "manifest_url": "https://github.com/salahag-dev/lanewise-data/releases/download/bahrain-20261227-2121/manifest.json",
+          "download_bytes": 20161600,
+          "installed_bytes": 50957300,
+          "files": [
+            {
+              "name": "map.pmtiles",
+              "bytes": 9770838,
+              "sha256": "80a849fe322b4ede127cc08207242f0f5d43844cdb2e6417e337380279c1c4da",
+              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/bahrain-20261227-2121/map.pmtiles"
+            },
+            {
+              "name": "routing.tar.xz",
+              "bytes": 10389580,
+              "sha256": "3175937d0141d5e502f0d12907272098db0061e4125e9398050fd8b4cc5bc624",
+              "compression": "xz",
+              "unpacked": {
+                "name": "routing.tar",
+                "bytes": 41185280,
+                "sha256": "26b3682a75162d18d7eb0e2ca14410cf3a49d6411f852d46c69949a8c8476cc6"
+              },
+              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/bahrain-20261227-2121/routing.tar.xz"
+            },
+            {
+              "name": "coverage.geojson",
+              "bytes": 1182,
+              "sha256": "708f3d032677542cc4420deac16c6576f9ce02bdcca516808bc857f9cac58a0a",
+              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/bahrain-20261227-2121/coverage.geojson"
+            }
+          ]
+        },
+        {
           "tag": "bahrain-20261220-2121",
           "published_at": "2026-12-21T11:35:16Z",
           "source": {
@@ -56,48 +98,6 @@
               "url": "https://github.com/salahag-dev/lanewise-data/releases/download/bahrain-20261220-2121/coverage.geojson"
             }
           ]
-        },
-        {
-          "tag": "bahrain-20261108-2121",
-          "published_at": "2026-11-09T12:35:00Z",
-          "source": {
-            "name": "Geofabrik GCC States extract",
-            "osm_data_timestamp": "2026-11-08T21:21:00Z",
-            "newest_object": "2026-11-08T21:07:36Z",
-            "last_modified": "Sun, 08 Nov 2026 23:47:24 GMT",
-            "md5": "fb3a3b8daa6c72fb2e6373b0380868f4"
-          },
-          "built_at": "2026-11-09T12:34:57Z",
-          "run": "https://github.com/salahag-dev/lanewise-data/actions/runs/42617513472",
-          "manifest_url": "https://github.com/salahag-dev/lanewise-data/releases/download/bahrain-20261108-2121/manifest.json",
-          "download_bytes": 19638946,
-          "installed_bytes": 49481814,
-          "files": [
-            {
-              "name": "map.pmtiles",
-              "bytes": 9575352,
-              "sha256": "53825ee124584006f349b4417f96ddc53c5cec321b4e9c7b00cada148b05ec98",
-              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/bahrain-20261108-2121/map.pmtiles"
-            },
-            {
-              "name": "routing.tar.xz",
-              "bytes": 10062412,
-              "sha256": "48c48bb9224ac44faad1395495c22109dd2c6b8445fd4c5dfbee1cada48e9021",
-              "compression": "xz",
-              "unpacked": {
-                "name": "routing.tar",
-                "bytes": 39905280,
-                "sha256": "c01b4c5998736b6052261fde497bd3b1320c2e8f64bc1ead48fd40a6482b6d7b"
-              },
-              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/bahrain-20261108-2121/routing.tar.xz"
-            },
-            {
-              "name": "coverage.geojson",
-              "bytes": 1182,
-              "sha256": "708f3d032677542cc4420deac16c6576f9ce02bdcca516808bc857f9cac58a0a",
-              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/bahrain-20261108-2121/coverage.geojson"
-            }
-          ]
         }
       ]
     },
@@ -113,6 +113,48 @@
       ],
       "coverage_note": "The country's OpenStreetMap border plus 20 km, so roads that cross a border briefly stay routable.",
       "packs": [
+        {
+          "tag": "kuwait-20261227-2121",
+          "published_at": "2026-12-28T12:51:18Z",
+          "source": {
+            "name": "Geofabrik GCC States extract",
+            "osm_data_timestamp": "2026-12-27T21:21:36Z",
+            "newest_object": "2026-12-27T21:19:06Z",
+            "last_modified": "Mon, 28 Dec 2026 00:15:24 GMT",
+            "md5": "a2a411f997b808b311a1d27d98a5dd0b"
+          },
+          "built_at": "2026-12-28T12:51:03Z",
+          "run": "https://github.com/salahag-dev/lanewise-data/actions/runs/52298028221",
+          "manifest_url": "https://github.com/salahag-dev/lanewise-data/releases/download/kuwait-20261227-2121/manifest.json",
+          "download_bytes": 26928034,
+          "installed_bytes": 63256558,
+          "files": [
+            {
+              "name": "map.pmtiles",
+              "bytes": 14492164,
+              "sha256": "a721207a059957b4b9b64f3b807a3aa1a2c1d07911ed1a9dd46a07e578c02db9",
+              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/kuwait-20261227-2121/map.pmtiles"
+            },
+            {
+              "name": "routing.tar.xz",
+              "bytes": 12434356,
+              "sha256": "250fea4e55384710d881eebf5d51a27e45af77039480e13d946e033e177c0595",
+              "compression": "xz",
+              "unpacked": {
+                "name": "routing.tar",
+                "bytes": 48762880,
+                "sha256": "3c4d84664cf98c319efd1cb6491740a8810c9ed332a5d829e57cad5e5b70b71d"
+              },
+              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/kuwait-20261227-2121/routing.tar.xz"
+            },
+            {
+              "name": "coverage.geojson",
+              "bytes": 1514,
+              "sha256": "f29347bee5c5768942d2c24214847a07d14dd707835ba78349ab0151fef7a03d",
+              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/kuwait-20261227-2121/coverage.geojson"
+            }
+          ]
+        },
         {
           "tag": "kuwait-20261220-2121",
           "published_at": "2026-12-21T11:36:45Z",
@@ -154,48 +196,6 @@
               "url": "https://github.com/salahag-dev/lanewise-data/releases/download/kuwait-20261220-2121/coverage.geojson"
             }
           ]
-        },
-        {
-          "tag": "kuwait-20261108-2121",
-          "published_at": "2026-11-09T12:38:52Z",
-          "source": {
-            "name": "Geofabrik GCC States extract",
-            "osm_data_timestamp": "2026-11-08T21:21:00Z",
-            "newest_object": "2026-11-08T21:07:36Z",
-            "last_modified": "Sun, 08 Nov 2026 23:47:24 GMT",
-            "md5": "fb3a3b8daa6c72fb2e6373b0380868f4"
-          },
-          "built_at": "2026-11-09T12:38:48Z",
-          "run": "https://github.com/salahag-dev/lanewise-data/actions/runs/42617513472",
-          "manifest_url": "https://github.com/salahag-dev/lanewise-data/releases/download/kuwait-20261108-2121/manifest.json",
-          "download_bytes": 26914261,
-          "installed_bytes": 63197677,
-          "files": [
-            {
-              "name": "map.pmtiles",
-              "bytes": 14484483,
-              "sha256": "2b0a0f3d81bfcbcf06c2ae9f5ee948246bc2ca88c41c8be2759e1ec05a5348fe",
-              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/kuwait-20261108-2121/map.pmtiles"
-            },
-            {
-              "name": "routing.tar.xz",
-              "bytes": 12428264,
-              "sha256": "bd8a0149e9bea4128c022bf7da023b8dc8fa26ded90937f223c8c5fdf18a0113",
-              "compression": "xz",
-              "unpacked": {
-                "name": "routing.tar",
-                "bytes": 48711680,
-                "sha256": "7e53c13d1732102cf602c7dcaa6166a697f23484a501a8bfe2d16d4564ec1fab"
-              },
-              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/kuwait-20261108-2121/routing.tar.xz"
-            },
-            {
-              "name": "coverage.geojson",
-              "bytes": 1514,
-              "sha256": "f29347bee5c5768942d2c24214847a07d14dd707835ba78349ab0151fef7a03d",
-              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/kuwait-20261108-2121/coverage.geojson"
-            }
-          ]
         }
       ]
     },
@@ -211,6 +211,48 @@
       ],
       "coverage_note": "The country's OpenStreetMap border plus 20 km, so roads that cross a border briefly stay routable.",
       "packs": [
+        {
+          "tag": "oman-20261227-2121",
+          "published_at": "2026-12-28T12:52:27Z",
+          "source": {
+            "name": "Geofabrik GCC States extract",
+            "osm_data_timestamp": "2026-12-27T21:21:36Z",
+            "newest_object": "2026-12-27T21:19:06Z",
+            "last_modified": "Mon, 28 Dec 2026 00:15:24 GMT",
+            "md5": "a2a411f997b808b311a1d27d98a5dd0b"
+          },
+          "built_at": "2026-12-28T12:52:12Z",
+          "run": "https://github.com/salahag-dev/lanewise-data/actions/runs/52298028221",
+          "manifest_url": "https://github.com/salahag-dev/lanewise-data/releases/download/oman-20261227-2121/manifest.json",
+          "download_bytes": 93567284,
+          "installed_bytes": 181970400,
+          "files": [
+            {
+              "name": "map.pmtiles",
+              "bytes": 59535728,
+              "sha256": "c3fa8795c3be95a88bb4048e43f410d5b7726a2c9700ba995cb74d6f0f23258c",
+              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/oman-20261227-2121/map.pmtiles"
+            },
+            {
+              "name": "routing.tar.xz",
+              "bytes": 34026324,
+              "sha256": "e8580063a5ec997dd5407e7002c32abb9a7d954bfb60fd21de6120fd6f8a8ad3",
+              "compression": "xz",
+              "unpacked": {
+                "name": "routing.tar",
+                "bytes": 122429440,
+                "sha256": "60e87ebb7f097ed1d0f69e96b544cfb9c6af3e6032b1387871fe8cf642e7d8f1"
+              },
+              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/oman-20261227-2121/routing.tar.xz"
+            },
+            {
+              "name": "coverage.geojson",
+              "bytes": 5232,
+              "sha256": "2684d9039cfb7c82b55c4e3d6c82152ff93853f1f94742509e0b83fff5f87c33",
+              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/oman-20261227-2121/coverage.geojson"
+            }
+          ]
+        },
         {
           "tag": "oman-20261220-2121",
           "published_at": "2026-12-21T11:36:51Z",
@@ -252,48 +294,6 @@
               "url": "https://github.com/salahag-dev/lanewise-data/releases/download/oman-20261220-2121/coverage.geojson"
             }
           ]
-        },
-        {
-          "tag": "oman-20261213-2120",
-          "published_at": "2026-12-14T20:38:14Z",
-          "source": {
-            "name": "Geofabrik GCC States extract",
-            "osm_data_timestamp": "2026-12-13T21:20:59Z",
-            "newest_object": "2026-12-13T20:25:04Z",
-            "last_modified": "Mon, 14 Dec 2026 00:18:44 GMT",
-            "md5": "0d8c87ff17b96f4a756027c276da843d"
-          },
-          "built_at": "2026-12-14T20:38:08Z",
-          "run": "https://github.com/salahag-dev/lanewise-data/actions/runs/49384161061",
-          "manifest_url": "https://github.com/salahag-dev/lanewise-data/releases/download/oman-20261213-2120/manifest.json",
-          "download_bytes": 93711415,
-          "installed_bytes": 182259711,
-          "files": [
-            {
-              "name": "map.pmtiles",
-              "bytes": 59558799,
-              "sha256": "549646df409a4c3dfec1fd4406564b82aa312f666a654d172d8e7c01d3d7fe85",
-              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/oman-20261213-2120/map.pmtiles"
-            },
-            {
-              "name": "routing.tar.xz",
-              "bytes": 34147384,
-              "sha256": "5bdf7fb4ada2cd5a7a5a845fa5ba66ecd7ca32c29ff3dee894a7d846ad86dcb8",
-              "compression": "xz",
-              "unpacked": {
-                "name": "routing.tar",
-                "bytes": 122695680,
-                "sha256": "850de1442add570f7fffd093205bfc3cdf613e6aab5badaa19c03209a94897a0"
-              },
-              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/oman-20261213-2120/routing.tar.xz"
-            },
-            {
-              "name": "coverage.geojson",
-              "bytes": 5232,
-              "sha256": "2684d9039cfb7c82b55c4e3d6c82152ff93853f1f94742509e0b83fff5f87c33",
-              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/oman-20261213-2120/coverage.geojson"
-            }
-          ]
         }
       ]
     },
@@ -309,6 +309,48 @@
       ],
       "coverage_note": "The country's OpenStreetMap border plus 20 km, so roads that cross a border briefly stay routable.",
       "packs": [
+        {
+          "tag": "qatar-20261227-2121",
+          "published_at": "2026-12-28T12:51:36Z",
+          "source": {
+            "name": "Geofabrik GCC States extract",
+            "osm_data_timestamp": "2026-12-27T21:21:36Z",
+            "newest_object": "2026-12-27T21:19:06Z",
+            "last_modified": "Mon, 28 Dec 2026 00:15:24 GMT",
+            "md5": "a2a411f997b808b311a1d27d98a5dd0b"
+          },
+          "built_at": "2026-12-28T12:51:20Z",
+          "run": "https://github.com/salahag-dev/lanewise-data/actions/runs/52298028221",
+          "manifest_url": "https://github.com/salahag-dev/lanewise-data/releases/download/qatar-20261227-2121/manifest.json",
+          "download_bytes": 37767616,
+          "installed_bytes": 89434648,
+          "files": [
+            {
+              "name": "map.pmtiles",
+              "bytes": 19052888,
+              "sha256": "4852088be7e29901031ff18fa1f87424fcaa4cae41da3eac1ccdf862d85fcd0d",
+              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/qatar-20261227-2121/map.pmtiles"
+            },
+            {
+              "name": "routing.tar.xz",
+              "bytes": 18712488,
+              "sha256": "f8bdc9d468139ce9a9fce9e5d7cfd0b4d4017a994ba5936ba1de9c1222935802",
+              "compression": "xz",
+              "unpacked": {
+                "name": "routing.tar",
+                "bytes": 70379520,
+                "sha256": "f99f317c6b657fe535eab33e6f0f3d766ccf36c2be5601cbec2c7099a6550486"
+              },
+              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/qatar-20261227-2121/routing.tar.xz"
+            },
+            {
+              "name": "coverage.geojson",
+              "bytes": 2240,
+              "sha256": "6614e6fa7f84e0d093e72944ecd876dfe9b346e3bcda7e76a539ac084a574030",
+              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/qatar-20261227-2121/coverage.geojson"
+            }
+          ]
+        },
         {
           "tag": "qatar-20261220-2121",
           "published_at": "2026-12-21T11:36:09Z",
@@ -350,48 +392,6 @@
               "url": "https://github.com/salahag-dev/lanewise-data/releases/download/qatar-20261220-2121/coverage.geojson"
             }
           ]
-        },
-        {
-          "tag": "qatar-20261213-2120",
-          "published_at": "2026-12-14T20:38:09Z",
-          "source": {
-            "name": "Geofabrik GCC States extract",
-            "osm_data_timestamp": "2026-12-13T21:20:59Z",
-            "newest_object": "2026-12-13T20:25:04Z",
-            "last_modified": "Mon, 14 Dec 2026 00:18:44 GMT",
-            "md5": "0d8c87ff17b96f4a756027c276da843d"
-          },
-          "built_at": "2026-12-14T20:38:05Z",
-          "run": "https://github.com/salahag-dev/lanewise-data/actions/runs/49384161061",
-          "manifest_url": "https://github.com/salahag-dev/lanewise-data/releases/download/qatar-20261213-2120/manifest.json",
-          "download_bytes": 37762182,
-          "installed_bytes": 89422686,
-          "files": [
-            {
-              "name": "map.pmtiles",
-              "bytes": 19051166,
-              "sha256": "3f95469c1e6d4a3f352067dd1f757a13c24ebb456391354499e96fe9eaa786cf",
-              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/qatar-20261213-2120/map.pmtiles"
-            },
-            {
-              "name": "routing.tar.xz",
-              "bytes": 18708776,
-              "sha256": "712799ef9b91192724bc2f9f9c6626109125262ae704929406bf2f0ed46e825a",
-              "compression": "xz",
-              "unpacked": {
-                "name": "routing.tar",
-                "bytes": 70369280,
-                "sha256": "279bfb46f870c2397728773c30b030b20e47f7947df9dc72f10f330a17f560c8"
-              },
-              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/qatar-20261213-2120/routing.tar.xz"
-            },
-            {
-              "name": "coverage.geojson",
-              "bytes": 2240,
-              "sha256": "6614e6fa7f84e0d093e72944ecd876dfe9b346e3bcda7e76a539ac084a574030",
-              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/qatar-20261213-2120/coverage.geojson"
-            }
-          ]
         }
       ]
     },
@@ -407,6 +407,48 @@
       ],
       "coverage_note": "The country's OpenStreetMap border plus 20 km, so roads that cross a border briefly stay routable.",
       "packs": [
+        {
+          "tag": "saudi-arabia-20261227-2121",
+          "published_at": "2026-12-28T12:54:47Z",
+          "source": {
+            "name": "Geofabrik GCC States extract",
+            "osm_data_timestamp": "2026-12-27T21:21:36Z",
+            "newest_object": "2026-12-27T21:19:06Z",
+            "last_modified": "Mon, 28 Dec 2026 00:15:24 GMT",
+            "md5": "a2a411f997b808b311a1d27d98a5dd0b"
+          },
+          "built_at": "2026-12-28T12:54:35Z",
+          "run": "https://github.com/salahag-dev/lanewise-data/actions/runs/52298028221",
+          "manifest_url": "https://github.com/salahag-dev/lanewise-data/releases/download/saudi-arabia-20261227-2121/manifest.json",
+          "download_bytes": 373760662,
+          "installed_bytes": 674318030,
+          "files": [
+            {
+              "name": "map.pmtiles",
+              "bytes": 270312946,
+              "sha256": "2f35abeade2efe76dc32259e35c6949d4e268a9439a76c27985d4df19d6f4847",
+              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/saudi-arabia-20261227-2121/map.pmtiles"
+            },
+            {
+              "name": "routing.tar.xz",
+              "bytes": 103441352,
+              "sha256": "49e8e8a70b9b56c4b3343c74e8fd887be55af9aacf0fbe442ff650d6ed1a62bc",
+              "compression": "xz",
+              "unpacked": {
+                "name": "routing.tar",
+                "bytes": 403998720,
+                "sha256": "2c036160380d6a0c3ae68792c0393ecf04d10dba87b6c4109980541dcb7dd3d5"
+              },
+              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/saudi-arabia-20261227-2121/routing.tar.xz"
+            },
+            {
+              "name": "coverage.geojson",
+              "bytes": 6364,
+              "sha256": "49861542d7b8eafd53fe7b4e678aa68acf6f8f635a7bf675f4802c1f0cc62a80",
+              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/saudi-arabia-20261227-2121/coverage.geojson"
+            }
+          ]
+        },
         {
           "tag": "saudi-arabia-20261220-2121",
           "published_at": "2026-12-21T11:36:19Z",
@@ -448,48 +490,6 @@
               "url": "https://github.com/salahag-dev/lanewise-data/releases/download/saudi-arabia-20261220-2121/coverage.geojson"
             }
           ]
-        },
-        {
-          "tag": "saudi-arabia-20261213-2120",
-          "published_at": "2026-12-14T20:40:10Z",
-          "source": {
-            "name": "Geofabrik GCC States extract",
-            "osm_data_timestamp": "2026-12-13T21:20:59Z",
-            "newest_object": "2026-12-13T20:25:04Z",
-            "last_modified": "Mon, 14 Dec 2026 00:18:44 GMT",
-            "md5": "0d8c87ff17b96f4a756027c276da843d"
-          },
-          "built_at": "2026-12-14T20:39:55Z",
-          "run": "https://github.com/salahag-dev/lanewise-data/actions/runs/49384161061",
-          "manifest_url": "https://github.com/salahag-dev/lanewise-data/releases/download/saudi-arabia-20261213-2120/manifest.json",
-          "download_bytes": 373219578,
-          "installed_bytes": 672971894,
-          "files": [
-            {
-              "name": "map.pmtiles",
-              "bytes": 270103450,
-              "sha256": "b8be683d707fe33143b8273282447ed401604409d2251d65cdc642f768c3a290",
-              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/saudi-arabia-20261213-2120/map.pmtiles"
-            },
-            {
-              "name": "routing.tar.xz",
-              "bytes": 103109764,
-              "sha256": "852d13df46181094a89414ff57e84a1d3b2804522cbfca3001a880ffb3da596b",
-              "compression": "xz",
-              "unpacked": {
-                "name": "routing.tar",
-                "bytes": 402862080,
-                "sha256": "fed3c7c5a65c49b0b6bf34de51ff72ff7873e19889134811e773afc5c5c382af"
-              },
-              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/saudi-arabia-20261213-2120/routing.tar.xz"
-            },
-            {
-              "name": "coverage.geojson",
-              "bytes": 6364,
-              "sha256": "49861542d7b8eafd53fe7b4e678aa68acf6f8f635a7bf675f4802c1f0cc62a80",
-              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/saudi-arabia-20261213-2120/coverage.geojson"
-            }
-          ]
         }
       ]
     },
@@ -505,6 +505,48 @@
       ],
       "coverage_note": "The country's OpenStreetMap border plus 20 km, so roads that cross a border briefly stay routable.",
       "packs": [
+        {
+          "tag": "uae-20261227-2121",
+          "published_at": "2026-12-28T12:52:45Z",
+          "source": {
+            "name": "Geofabrik GCC States extract",
+            "osm_data_timestamp": "2026-12-27T21:21:36Z",
+            "newest_object": "2026-12-27T21:19:06Z",
+            "last_modified": "Mon, 28 Dec 2026 00:15:24 GMT",
+            "md5": "a2a411f997b808b311a1d27d98a5dd0b"
+          },
+          "built_at": "2026-12-28T12:52:37Z",
+          "run": "https://github.com/salahag-dev/lanewise-data/actions/runs/52298028221",
+          "manifest_url": "https://github.com/salahag-dev/lanewise-data/releases/download/uae-20261227-2121/manifest.json",
+          "download_bytes": 123408922,
+          "installed_bytes": 286023838,
+          "files": [
+            {
+              "name": "map.pmtiles",
+              "bytes": 66095823,
+              "sha256": "8652730010727dd2ff908b906194f4b6590dbe9ae0f52ad850cbbd3623c221f4",
+              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/uae-20261227-2121/map.pmtiles"
+            },
+            {
+              "name": "routing.tar.xz",
+              "bytes": 57309564,
+              "sha256": "b960edd70c9c63704ec908448d2ca1314c688a2ce4936dc008c5a30454e098ac",
+              "compression": "xz",
+              "unpacked": {
+                "name": "routing.tar",
+                "bytes": 219924480,
+                "sha256": "a4b518fece14534ee3b5efca3ea0c645b42b16fcf3d438e0802ac6e765e3423a"
+              },
+              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/uae-20261227-2121/routing.tar.xz"
+            },
+            {
+              "name": "coverage.geojson",
+              "bytes": 3535,
+              "sha256": "e59855dc9ccecff2ddb33b07fe8fd3d7a2bf1b6da2b6a05614f3f0f609f67dc8",
+              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/uae-20261227-2121/coverage.geojson"
+            }
+          ]
+        },
         {
           "tag": "uae-20261122-2120",
           "published_at": "2026-11-23T14:10:31Z",
@@ -544,48 +586,6 @@
               "bytes": 3535,
               "sha256": "e59855dc9ccecff2ddb33b07fe8fd3d7a2bf1b6da2b6a05614f3f0f609f67dc8",
               "url": "https://github.com/salahag-dev/lanewise-data/releases/download/uae-20261122-2120/coverage.geojson"
-            }
-          ]
-        },
-        {
-          "tag": "uae-20261115-2122",
-          "published_at": "2026-11-16T12:30:46Z",
-          "source": {
-            "name": "Geofabrik GCC States extract",
-            "osm_data_timestamp": "2026-11-15T21:22:28Z",
-            "newest_object": "2026-11-15T21:00:41Z",
-            "last_modified": "Sun, 15 Nov 2026 23:58:05 GMT",
-            "md5": "18e8f3c99892c57f7c178d6f57c5fc53"
-          },
-          "built_at": "2026-11-16T12:30:42Z",
-          "run": "https://github.com/salahag-dev/lanewise-data/actions/runs/43866298697",
-          "manifest_url": "https://github.com/salahag-dev/lanewise-data/releases/download/uae-20261115-2122/manifest.json",
-          "download_bytes": 123171064,
-          "installed_bytes": 285464908,
-          "files": [
-            {
-              "name": "map.pmtiles",
-              "bytes": 65966973,
-              "sha256": "d0d070e3646dbc91301db5c68453e4c59c91d82cac2ebd90d26bebe063c4ec2a",
-              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/uae-20261115-2122/map.pmtiles"
-            },
-            {
-              "name": "routing.tar.xz",
-              "bytes": 57200556,
-              "sha256": "9ac53b6542556bb7b1016968e22f54bc6eddb1ba33046426c380a556fc3da828",
-              "compression": "xz",
-              "unpacked": {
-                "name": "routing.tar",
-                "bytes": 219494400,
-                "sha256": "cf48f308578c95c355b456dbf9c14a097c2877df6c6d0020cdd091f561312019"
-              },
-              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/uae-20261115-2122/routing.tar.xz"
-            },
-            {
-              "name": "coverage.geojson",
-              "bytes": 3535,
-              "sha256": "e59855dc9ccecff2ddb33b07fe8fd3d7a2bf1b6da2b6a05614f3f0f609f67dc8",
-              "url": "https://github.com/salahag-dev/lanewise-data/releases/download/uae-20261115-2122/coverage.geojson"
             }
           ]
         }
